@@ -56,6 +56,7 @@ These steps are for Home Assistant 2026.11 and later, where HACS is built in as 
 | Fewer recorder rows: Distance is republished only when it moves by max(0.2 m, 10%), and Floor no longer carries the area attributes | [#869](https://github.com/agittins/bermuda/pull/869) |
 | A Private BLE (IRK) device is placed right after a restart, instead of waiting minutes for its next changed advert | [#895](https://github.com/agittins/bermuda/pull/895) |
 | Scanners with the same name (e.g. several tablets or speakers) are listed separately in calibration, so each can be calibrated | [#853](https://github.com/agittins/bermuda/pull/853) |
+| Downloading diagnostics no longer blocks Home Assistant for minutes on a busy install (redaction looked for every address in every string), and a string with several addresses has all of them redacted | [#928](https://github.com/agittins/bermuda/pull/928) (by @nkiest), plus a fix here so overlapping addresses are all redacted |
 
 Problems with this build: [this repository's issues](https://github.com/davidcoulson/bermuda-patched/issues). Everything else, including all the documentation below, is the original's.
 
